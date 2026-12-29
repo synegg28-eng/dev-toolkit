@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A private, local-first collection of browser-based developer utilities.">
+  <title>Dev Toolkit — Developer utilities</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="utils.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="identity"><span class="mark" aria-hidden="true">&gt;_</span><span>Dev Toolkit</span></div>
+      <span class="privacy">Runs in your browser</span>
+    </header>
+    <section class="intro"><h1>Everyday developer utilities.</h1><p>Format, convert and inspect data without uploading it to a server.</p></section>
+    <div class="workspace">
+      <nav aria-label="Developer tools" id="tool-nav"></nav>
+      <section class="panel" aria-labelledby="tool-title">
+        <div class="panel-head"><div><h2 id="tool-title"></h2><p id="tool-description"></p></div></div>
+        <div class="settings">
+          <label id="action-label" for="action">Action</label><select id="action"></select>
+        </div>
+        <div class="editors">
+          <div class="editor"><label for="input">Input</label><textarea id="input" spellcheck="false" placeholder="Paste your input here"></textarea></div>
+          <div class="editor"><label for="output">Output</label><textarea id="output" readonly spellcheck="false" placeholder="Your result appears here"></textarea></div>
+        </div>
+        <div class="controls">
+          <button id="run" class="primary" type="button">Run tool</button>
+          <button id="example" type="button">Load example</button>
+          <button id="clear" type="button">Clear</button>
+          <button id="copy" type="button">Copy output</button>
+        </div>
+        <p id="status" role="status" aria-live="polite"></p>
+      </section>
+    </div>
+    <footer>Open source · No dependencies · No accounts</footer>
+  </main>
+</body>
+</html>
